@@ -1,0 +1,6 @@
+{
+  "db_user": "admin",
+  "db_pass": "not_the_password",
+  "old_flag": "flag{backup_files_are_safe}",
+  "admin_path_hint": "U3VwZXIgU2VjcmV0IFBhdGg="
+}
